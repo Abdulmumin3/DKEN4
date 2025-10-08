@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dead Kenny ($DKEN) - The Spookiest Memecoin</title>
+    <link rel="icon" type="image/svg+xml" href="kenny-icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+
+  <body>
+    <!-- Animated Background -->
+    <div class="halloween-bg">
+      <div class="floating-ghost ghost-1"></div>
+      <div class="floating-ghost ghost-2"></div>
+      <div class="floating-ghost ghost-3"></div>
+      <div class="bat bat-1"></div>
+      <div class="bat bat-2"></div>
+      <div class="pumpkin pumpkin-1"></div>
+      <div class="pumpkin pumpkin-2"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <img src="kenny-icon.svg" alt="Dead Kenny" class="logo-img">
+          <span>$DKEN</span>
+        </div>
+        
+        <div class="nav-links desktop-nav">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#tokenomics" class="nav-link">Tokenomics</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#roadmap" class="nav-link">Roadmap</a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://x.com/i/communities/1832018337141776441" target="_blank" class="social-link" aria-label="X (Twitter)">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://t.me/DKENonSOLANA" target="_blank" class="social-link" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.56c-.21 2.27-1.13 7.75-1.6 10.29-.2 1.08-.59 1.44-.97 1.47-.82.07-1.45-.54-2.24-.97-1.24-.68-1.94-1.1-3.14-1.77-1.39-.77-.49-1.19.3-1.88.21-.18 3.85-3.53 3.92-3.83.01-.04.02-.18-.07-.26s-.22-.05-.31-.03c-.13.03-2.21 1.41-6.24 4.13-.59.41-1.12.61-1.6.6-.53-.01-1.54-.3-2.29-.54-.92-.3-1.65-.46-1.59-.97.03-.27.4-.54 1.11-.83 4.34-1.89 7.24-3.14 8.69-3.75 4.14-1.72 5-2.02 5.56-2.03.12 0 .39.03.57.17.15.12.19.28.21.44-.01.12.01.24 0 .38z"/></svg>
+          </a>
+        </div>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-content">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#tokenomics" class="mobile-nav-link">Tokenomics</a>
+        <a href="#gallery" class="mobile-nav-link">Gallery</a>
+        <a href="#roadmap" class="mobile-nav-link">Roadmap</a>
+        <div class="mobile-social-links">
+          <a href="https://x.com/i/communities/1832018337141776441" target="_blank" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://t.me/DKENonSOLANA" target="_blank" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.56c-.21 2.27-1.13 7.75-1.6 10.29-.2 1.08-.59 1.44-.97 1.47-.82.07-1.45-.54-2.24-.97-1.24-.68-1.94-1.1-3.14-1.77-1.39-.77-.49-1.19.3-1.88.21-.18 3.85-3.53 3.92-3.83.01-.04.02-.18-.07-.26s-.22-.05-.31-.03c-.13.03-2.21 1.41-6.24 4.13-.59.41-1.12.61-1.6.6-.53-.01-1.54-.3-2.29-.54-.92-.3-1.65-.46-1.59-.97.03-.27.4-.54 1.11-.83 4.34-1.89 7.24-3.14 8.69-3.75 4.14-1.72 5-2.02 5.56-2.03.12 0 .39.03.57.17.15.12.19.28.21.44-.01.12.01.24 0 .38z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Dead Kenny ($DKEN)</h1>
+        <p>The spookiest memecoin on the blockchain. Powered by community, memes, and chaos.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn-primary">Buy $DKEN</a>
+          <a href="#about" class="btn-secondary">Learn More</a>
+        </div>
+        <div class="countdown">
+          <div><span id="days">00</span><small>Days</small></div>
+          <div><span id="hours">00</span><small>Hours</small></div>
+          <div><span id="minutes">00</span><small>Minutes</small></div>
+          <div><span id="seconds">00</span><small>Seconds</small></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <h2>About Dead Kenny</h2>
+      <p>$DKEN is not just a coin. It's a resurrection of the meme spirit — wild, chaotic, and unstoppable. Born for those who laugh at the markets and trade with their souls.</p>
+    </section>
+
+    <!-- Tokenomics Section -->
+    <section id="tokenomics" class="tokenomics">
+      <h2>Tokenomics</h2>
+      <div class="token-stats">
+        <div><h3>1B</h3><p>Total Supply</p></div>
+        <div><h3>50%</h3><p>Liquidity</p></div>
+        <div><h3>25%</h3><p>Community</p></div>
+        <div><h3>25%</h3><p>Marketing & Dev</p></div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+      <h2>Gallery</h2>
+      <div class="gallery-grid">
+        <img src="../images/dken1.jpg" alt="Dead Kenny art 1">
+        <img src="../images/dken4.jpg" alt="Dead Kenny art 2">
+        <img src="../images/dken7.jpg" alt="Dead Kenny art 3">
+      </div>
+    </section>
+
+    <!-- Roadmap Section -->
+    <section id="roadmap" class="roadmap">
+      <h2>Roadmap</h2>
+      <ul>
+        <li>Phase 1: Launch & Community Growth</li>
+        <li>Phase 2: Partnerships & CEX Listing</li>
+        <li>Phase 3: NFT Integration</li>
+        <li>Phase 4: Global Memetic Domination</li>
+      </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 Dead Kenny ($DKEN). All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
